@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Institución Educativa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-red-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">CENTRO DE EDUCACION ALTERNATIVA "SOR HILTRUDE SAN IGNACIO"</h1>
+      
+      <nav class="space-x-6">
+        <a href="#inicio" class="hover:text-yellow-300">Inicio</a>
+        <a href="#nosotros" class="hover:text-yellow-300">Nosotros</a>
+        <a href="#oferta" class="hover:text-yellow-300">Oferta</a>
+        <a href="#contacto" class="hover:text-yellow-300">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+
+  <section id="inicio" class="relative bg-cover bg-center h-[80vh]" style="background-image: url('img/vicen.jpeg');">
+    <div class="bg-black/50 w-full h-full flex flex-col justify-center items-center text-center text-white px-6">
+      <h2 class="text-4xl md:text-6xl font-bold animate__animated animate__fadeInDown">Formando Líderes con Valores</h2>
+      <p class="mt-4 text-lg md:text-2xl animate__animated animate__fadeInUp">Excelencia académica, ciencia y tecnología al servicio de la comunidad.</p>
+      <a href="#contacto" class="mt-6 px-6 py-3 bg-yellow-400 text-black font-semibold rounded-full shadow-lg hover:bg-yellow-500 transition transform hover:scale-105 animate__animated animate__zoomIn">Contáctanos</a>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="py-16 max-w-6xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <img src="img/cea.jpeg" alt="Nosotros" class="rounded-2xl shadow-lg animate__animated animate__fadeInLeft">
+      <div class="animate__animated animate__fadeInRight">
+        <h3 class="text-3xl font-bold mb-4">Sobre Nosotros</h3>
+        <p class="text-lg mb-4">Fundada en 1990, nuestra institución se caracteriza por la excelencia académica, el compromiso social y la formación integral de los estudiantes.</p>
+        <p class="text-lg">Promovemos la educación de calidad con programas innovadores y el uso de nuevas tecnologías en el aula.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA ACADEMICA -->
+  <section id="oferta" class="bg-gray-200 py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Nuestra Oferta Académica</h3>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition transform">
+          <img src="https://img.icons8.com/color/96/school-building.png" alt="Inicial" class="mx-auto mb-4">
+          <h4 class="font-semibold text-xl mb-2">Area Comercial</h4>
+          <p class="text-gray-600">Formación temprana en un entorno seguro y divertido.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition transform">
+          <img src="https://img.icons8.com/color/96/open-book--v1.png" alt="Primaria" class="mx-auto mb-4">
+          <h4 class="font-semibold text-xl mb-2">Area de Industrial</h4>
+          <p class="text-gray-600">Aprendizajes sólidos en lectura, escritura, ciencia y valores.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition transform">
+          <img src="https://img.icons8.com/color/96/graduation-cap.png" alt="Secundaria" class="mx-auto mb-4">
+          <h4 class="font-semibold text-xl mb-2">Primaria de Personas Jovenes y Adultas</h4>
+          <p class="text-gray-600">Preparación integral con enfoque en ciencias, arte y tecnología.</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition transform">
+          <img src="https://img.icons8.com/color/96/robot-2.png" alt="Técnico" class="mx-auto mb-4">
+          <h4 class="font-semibold text-xl mb-2">Area de Servicio</h4>
+          <p class="text-gray-600">Especialidades técnicas para el futuro profesional de los estudiantes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-16 max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">Contacto</h3>
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <p class="mb-4"><strong>Email:</strong> contacto@CeaSorhiltrude.edu</p>
+        <p class="mb-4"><strong>Teléfono:</strong> +591 72119850</p>
+        <p class="mb-4"><strong>Dirección:</strong> Barrio Guapasal S/N San Ignacio de Velasco </p>
+        <p>También puedes seguirnos en nuestras redes sociales para más información.</p>
+      </div>
+      <form class="bg-white shadow-lg rounded-xl p-6 space-y-4">
+        <input type="text" placeholder="Nombre" class="w-full border p-3 rounded-lg">
+        <input type="email" placeholder="Correo" class="w-full border p-3 rounded-lg">
+        <textarea placeholder="Mensaje" class="w-full border p-3 rounded-lg h-32"></textarea>
+        <button class="w-full bg-red-900 text-white py-3 rounded-lg font-semibold hover:bg-red-800 transition">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-red-900 text-white text-center py-6">
+    <p>&copy; 2025 C.E.A."SOR HILTRUDE SAN IGNACIO" - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
